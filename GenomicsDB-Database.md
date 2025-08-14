@@ -27,32 +27,3 @@
 * [Regular Expression Tester](https://regex101.com/)
 * [JSON Editor Online](https://jsoneditoronline.org)
 
-### Python Learning
-
-#### Python Typing and Type Hints
-
-* [documentation](https://docs.python.org/3/library/typing.html)
-* [Python Type Checking (Guide)](https://realpython.com/python-type-checking/)
-
-#### Pydantic
-
-a Python data validation library, powered by type hints
-
-* [documentation](https://docs.pydantic.dev/latest/)
-* [Pydantic Tutorial for Beginners: Enhance Your Data Validation Skills](https://www.youtube.com/watch?v=aMjGAh4cQTU)
-* [Pydantic Guide with Practical Examples](https://www.datacamp.com/tutorial/pydantic)
-
-### Navigating the `niagads-pylib`
-
-The NIAGADS Pylib is a `monorepo` containing code for more than just the GenomicsDB Database and ETL Pipeline.  To familiarize yourself with the library, please start your review with the following:
-
-#### Components
-
-* [utils](../../blob/main/components/niagads/utils)
-* [database](../../blob/main/components/niagads/database)
-* [postgres_dbi](../../blob/main/components/niagads/postgres_dbi)
-* [genome](../../blob/main/components/niagads/genome)
-
-#### Bases
-
-* [loaders](../../blob/main/bases/niagads/loaders)
