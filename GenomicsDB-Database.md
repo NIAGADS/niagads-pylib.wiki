@@ -21,13 +21,13 @@
 * [Python Indent](https://marketplace.visualstudio.com/items?itemName=KevinRose.vsc-python-indent)
 * [Todo Tree](https://marketplace.visualstudio.com/items?itemName=Gruntfuggly.todo-tree)
 
-### Python Learning
-
-#### Helpful Online Tools:
+### Helpful Online Tools:
 
 * [Online Python](https://www.online-python.com/)
 * [Regular Expression Tester](https://regex101.com/)
 * [JSON Editor Online](https://jsoneditoronline.org)
+
+### Python Learning
 
 #### Python Typing and Type Hints
 
