@@ -124,7 +124,6 @@ Creates a new project that will combine selected bases and components.
 - [Polylith documentation](https://polylith.gitbook.io/polylith)
 - [python-polylith (Python implementation)](https://github.com/polylith-python/python-polylith)
 - [Polylith workspace structure](https://polylith.gitbook.io/polylith/structure/workspace-structure)
-- [Environment Setup](./Environment-Setup) (for setting up your development tools)
 
 ---
 
