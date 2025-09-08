@@ -118,13 +118,13 @@ pipx install poetry==1.8.3
 
 ---
 
-## 7. Install python-polylith
+## 7. Install the multiproject and python-polylith poetry plugins
 
 **python-polylith** brings the [Polylith architecture](https://polylith.gitbook.io/polylith) to Python monorepos.
 
 ```sh
-pipx install python-polylith
-polylith --version
+poetry self add poetry-multiproject-plugin
+poetry self add poetry-polylith-plugin
 ```
 
 ---
